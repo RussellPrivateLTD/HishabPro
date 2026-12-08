@@ -1,145 +1,164 @@
-<div align="center"><img src="assets/hishabpro-banner.png" alt="HishabPro Official Banner" width="100%" />HishabPro
 
-Your Money. Your Control.
+<div align="center">
 
-A Smarter Way to Manage Your Personal Finances.
+<img src="assets/hishabpro-banner.png" alt="HishabPro Official Banner" width="100%" />
 
-""Version" (https://img.shields.io/badge/Version-1.0-16A34A?style=for-the-badge)" (https://github.com/RussellPrivateLTD/HishabPro/releases/tag/v1.0)
-""Platform" (https://img.shields.io/badge/Platform-Android-16A34A?style=for-the-badge&logo=android&logoColor=white)" (https://github.com/RussellPrivateLTD/HishabPro)
-""License" (https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)" (LICENSE)
+# HishabPro
 
-"⬇️ DOWNLOAD HISHABPRO v1.0" (https://github.com/RussellPrivateLTD/HishabPro/releases/tag/v1.0)
+### Your Money. Your Control.
 
-Developed by Russell Private LTD
+**A Smarter Way to Manage Your Personal Finances.**
 
-</div>---
+[![Version](https://img.shields.io/badge/Version-1.0-16A34A?style=for-the-badge)](https://github.com/RussellPrivateLTD/HishabPro/releases/tag/v1.0)
+[![Platform](https://img.shields.io/badge/Platform-Android-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/RussellPrivateLTD/HishabPro)
+[![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)](LICENSE)
 
-📱 About HishabPro
+<br/>
+
+<a href="https://github.com/RussellPrivateLTD/HishabPro/releases/tag/v1.0">
+<img src="https://img.shields.io/badge/⬇_DOWNLOAD_HISHABPRO-v1.0-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Download HishabPro v1.0"/>
+</a>
+
+**Developed by Russell Private LTD**
+
+</div>
+
+---
+
+## 📱 About HishabPro
 
 Managing money should be simple, organized, and stress-free.
 
-HishabPro is a modern personal finance management application for Android, designed to make everyday financial tracking easier.
+**HishabPro** is a modern personal finance management application for Android, designed to make everyday financial tracking easier.
 
-Whether you want to record your income, monitor daily expenses, plan your budget, or review your financial activity, HishabPro brings essential money-management tools together in one convenient place.
+Track your income, manage daily expenses, plan your budget, and review your financial activity — all in one convenient place.
 
-With a clean and user-friendly experience, HishabPro helps you stay organized and maintain better control over your finances.
+**Simple to use. Easy to manage. Built for everyday life.**
 
-Simple to use. Easy to manage. Built for everyday life.
+## ✨ Key Features
 
-✨ Key Features
+| Feature | Description |
+|---|---|
+| 💰 Income Tracking | Record and manage your income. |
+| 💸 Expense Tracking | Keep track of everyday spending. |
+| 🎯 Budget Planning | Organize your budget and spending. |
+| 📊 Financial Reports | Review your financial activity. |
+| 📈 Smart Dashboard | View your financial overview. |
+| 📁 Backup Support | Backup options for your records. |
+| 📶 Offline Experience | Use core features without internet access. |
+| 🚫 No Ads | Enjoy an advertisement-free experience. |
+| 👤 No Login Required | Start without account registration. |
 
-Feature| Description
-💰 Income Tracking| Record and manage your income.
-💸 Expense Tracking| Keep track of everyday spending.
-🎯 Budget Planning| Organize your budget and spending.
-📊 Financial Reports| Review your financial activity.
-📈 Smart Dashboard| View important financial information.
-📁 Backup Support| Backup options for your records.
-📶 Offline Experience| Use core features without internet access.
-🚫 Ad-Free Experience| Enjoy an advertisement-free interface.
-👤 No Login Required| Start using the app without registration.
+## 🚀 Why Choose HishabPro?
 
-🚀 Why HishabPro?
+- **Easy to Use:** Simple and user-friendly experience.
+- **Offline First:** Manage finances without depending on internet access for core features.
+- **Privacy Focused:** No account registration required.
+- **Ad-Free:** No advertisements or unnecessary distractions.
+- **Better Organization:** Keep your financial records organized in one place.
 
-HishabPro focuses on making personal finance management more convenient.
+## 📥 Download HishabPro
 
-- Easy to Use: A straightforward and user-friendly experience.
-- Offline First: Manage your finances without depending on an internet connection for core features.
-- Privacy Focused: No account registration required.
-- No Advertisements: Enjoy a clean and distraction-free experience.
-- Better Organization: Keep your income and expenses organized in one place.
+<div align="center">
 
-📥 Download HishabPro
+### HishabPro v1.0
 
-<div align="center">HishabPro v1.0
+**Your Personal Finance Management Companion**
 
-Your Personal Finance Management Companion
+<a href="https://github.com/RussellPrivateLTD/HishabPro/releases/tag/v1.0">
+<img src="https://img.shields.io/badge/DOWNLOAD_APK-GET_HISHABPRO_v1.0-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/>
+</a>
 
-""Download APK" (https://img.shields.io/badge/DOWNLOAD%20APK-HishabPro%20v1.0-16A34A?style=for-the-badge&logo=android&logoColor=white)" (https://github.com/RussellPrivateLTD/HishabPro/releases/tag/v1.0)
+<br/><br/>
 
-"VIEW OFFICIAL RELEASE →" (https://github.com/RussellPrivateLTD/HishabPro/releases/tag/v1.0)
+[View Official Release](https://github.com/RussellPrivateLTD/HishabPro/releases/tag/v1.0)
 
-</div>Download the official Android APK from the GitHub Releases page.
+</div>
 
-📲 Installation Guide
+## 📲 Installation Guide
 
-Follow these steps to install HishabPro:
-
-1. Visit the official "HishabPro v1.0 Release" (https://github.com/RussellPrivateLTD/HishabPro/releases/tag/v1.0) page.
-2. Find the APK file in the Assets section.
+1. Visit the official HishabPro Release page.
+2. Find the APK file in the **Assets** section.
 3. Download the APK to your Android device.
 4. Open the downloaded file and follow Android's installation instructions.
 5. Launch HishabPro and start managing your finances.
 
-Security Notice: Always download HishabPro from official distribution sources.
+**Security Notice:** Always download HishabPro from official distribution sources.
 
-🔐 Privacy & Offline Experience
+## 🔐 Privacy & Offline Experience
 
-Privacy and simplicity are important parts of the HishabPro experience.
+Privacy and simplicity are important parts of HishabPro.
 
 - No account registration required.
 - No advertisements.
 - Core features designed for offline use.
 - No internet connection required for everyday offline functionality.
 
-Keep backups of important financial records to help protect your data.
+Keep backups of important financial records.
 
-📦 Application Information
+## 📦 Application Information
 
-Details| Information
-Application Name| HishabPro
-Current Version| 1.0
-Release Tag| v1.0
-Platform| Android
-Category| Finance
-Developer| Russell Private LTD
-Distribution Format| APK
-License| Proprietary
+| Details | Information |
+|---|---|
+| Application Name | HishabPro |
+| Current Version | 1.0 |
+| Release Tag | v1.0 |
+| Platform | Android |
+| Category | Finance |
+| Developer | Russell Private LTD |
+| Distribution Format | APK |
+| License | Proprietary |
 
-👨‍💻 Developer
+## 👨‍💻 Developer
 
-<div align="center">Russell Private LTD
+<div align="center">
 
-Independent App Development Studio
+### Russell Private LTD
+
+**Independent App Development Studio**
 
 Building practical digital products with a focus on simplicity, usability, and innovation.
 
-""GitHub" (https://img.shields.io/badge/GitHub-Russell%20Private%20LTD-181717?style=for-the-badge&logo=github)" (https://github.com/RussellPrivateLTD)
+[![GitHub](https://img.shields.io/badge/GitHub-Russell_Private_LTD-181717?style=for-the-badge&logo=github)](https://github.com/RussellPrivateLTD)
 
-</div>🤝 Feedback & Support
+</div>
 
-Your feedback helps us improve.
+## 🤝 Feedback & Support
 
-If you discover a bug, experience an issue, or have an idea for improvement, feel free to contact us through the official GitHub repository.
+Your feedback helps us improve HishabPro.
 
-- "Report a Bug" (https://github.com/RussellPrivateLTD/HishabPro/issues)
-- "Visit Repository" (https://github.com/RussellPrivateLTD/HishabPro)
-- "Explore Releases" (https://github.com/RussellPrivateLTD/HishabPro/releases)
+Found a bug or have a suggestion?
 
-🔒 Copyright & License
+- [Report a Bug](https://github.com/RussellPrivateLTD/HishabPro/issues)
+- [Visit Repository](https://github.com/RussellPrivateLTD/HishabPro)
+- [Explore Releases](https://github.com/RussellPrivateLTD/HishabPro/releases)
 
-Copyright © 2026 Russell Private LTD. All Rights Reserved.
+## 🔒 Copyright & License
+
+**Copyright © 2026 Russell Private LTD. All Rights Reserved.**
 
 HishabPro is proprietary software.
 
-The application, its source code, branding, designs, and associated materials are protected by applicable copyright laws.
+The application, source code, branding, designs, and associated materials are protected by applicable copyright laws.
 
-Unauthorized copying, modification, redistribution, sublicensing, or commercial use of this project without prior written permission from Russell Private LTD is prohibited.
+Unauthorized copying, modification, redistribution, sublicensing, or commercial use without prior written permission from Russell Private LTD is prohibited.
 
-See the "LICENSE" (LICENSE) file for additional terms.
+See the [LICENSE](LICENSE) file for additional terms.
 
 ---
 
-<div align="center">HishabPro
+<div align="center">
 
-Your Money. Your Control.
+# HishabPro
 
-Manage Smarter. Live Better.
+### Your Money. Your Control.
 
-Made with ❤️ by Russell Private LTD
+**Manage Smarter. Live Better.**
 
-"⬇️ Download HishabPro v1.0" (https://github.com/RussellPrivateLTD/HishabPro/releases/tag/v1.0)
+Made with ❤️ by **Russell Private LTD**
 
-"GitHub Repository" (https://github.com/RussellPrivateLTD/HishabPro)
+[⬇️ Download HishabPro v1.0](https://github.com/RussellPrivateLTD/HishabPro/releases/tag/v1.0)
+
+[GitHub Repository](https://github.com/RussellPrivateLTD/HishabPro)
 
 </div>
