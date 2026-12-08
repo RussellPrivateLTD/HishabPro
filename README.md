@@ -1,7 +1,7 @@
 
 # HishabPro
 
-![HishabPro Official Banner](assets/hishabpro-banner.png)
+![HishabPro Official Banner](file_000000006b3482118b2d4035f510e461.png)
 
 ### Your Money. Your Control.
 
